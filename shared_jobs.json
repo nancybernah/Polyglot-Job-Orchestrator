@@ -1,0 +1,20 @@
+[
+    {
+        "JobId": "074ba0d3",
+        "Status": "Completed",
+        "Data": "hello from C#",
+        "Result": "PYTHON_PROCESSED: HELLO FROM C#"
+    },
+    {
+        "JobId": "69b6a73a",
+        "Status": "Completed",
+        "Data": "Message one",
+        "Result": "PYTHON_PROCESSED: MESSAGE ONE"
+    },
+    {
+        "JobId": "8c494471",
+        "Status": "Completed",
+        "Data": "Trial three",
+        "Result": "PYTHON_PROCESSED: TRIAL THREE"
+    }
+]
